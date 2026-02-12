@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/react-shop/static/css/main.b2661073.css",
+    "main.js": "/react-shop/static/js/main.e9179b38.js",
+    "index.html": "/react-shop/index.html",
+    "main.b2661073.css.map": "/react-shop/static/css/main.b2661073.css.map",
+    "main.e9179b38.js.map": "/react-shop/static/js/main.e9179b38.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b2661073.css",
+    "static/js/main.e9179b38.js"
+  ]
+}
